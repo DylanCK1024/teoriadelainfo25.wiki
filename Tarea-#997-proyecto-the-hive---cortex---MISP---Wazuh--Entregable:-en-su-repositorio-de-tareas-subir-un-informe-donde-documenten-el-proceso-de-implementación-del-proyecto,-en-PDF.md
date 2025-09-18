@@ -164,11 +164,11 @@ Servicios desplegados:
 
 ### 5.1 Conectividad
 
-Servicio.     URL.                           Puerto.  Estado.  Tiempo
+	•	Servicio     URL                            Puerto  Estado  Tiempo
 
-•TheHive.  http://localhost:9000/thehive       9000      ✅      <1s
-•Cortex.   http://localhost:9001/cortex.       9001.     ✅.     <1s
-•Nginx     https://localhost.                  443.      ✅.     <1s
+	•	TheHive  http://localhost:9000/thehive       9000      ✅      <1s
+	•	Cortex   http://localhost:9001/cortex.       9001     ✅     <1s
+	•	Nginx    https://localhost.                  443      ✅     <1s
 
 
 ### 5.2 Bases de Datos
