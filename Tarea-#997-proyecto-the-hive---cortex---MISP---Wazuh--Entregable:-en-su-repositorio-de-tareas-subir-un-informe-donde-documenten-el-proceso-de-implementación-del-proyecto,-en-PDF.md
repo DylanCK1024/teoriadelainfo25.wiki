@@ -145,7 +145,7 @@ docker compose version
 
 Variables de entorno (.env): configuradas para servicios, rutas, credenciales y versiones de contenedores.
 
-TheHive y Cortex: configurados index.conf y secret.conf con conexión a Elasticsearch y claves secretas.
+	•	TheHive y Cortex: configurados index.conf y secret.conf con conexión a Elasticsearch y claves secretas.
 
 SSL: certificados autofirmados para Nginx.
 Permisos: configurados con icacls para Elasticsearch en Windows.
@@ -183,13 +183,16 @@ Servicios desplegados:
 	•	Crear usuarios y organizaciones en TheHive y Cortex.
 	•	Integrar Cortex con TheHive vía API REST.
 
-⸻
+<img width="1328" height="691" alt="LOGINTHEHIVE" src="https://github.com/user-attachments/assets/5cec7f90-4719-4d0b-b89b-4d49dd6aaddb" />
+
+<img width="1328" height="691" alt="LOGINCORTEX" src="https://github.com/user-attachments/assets/7eaad7a9-ca75-4581-92f5-20a6d5e48e26" />
+
 
 ## 7. Gestión y Mantenimiento
 	•	Comandos para iniciar, detener, reiniciar servicios y revisar logs con Docker Compose.
 	•	Scripts de backup y restore: ./scripts/backup.sh, restore.sh, reset.sh.
 
-⸻
+
 
 ## 8. Seguridad
 	•	Autenticación en Elasticsearch y Cassandra
