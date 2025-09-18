@@ -166,9 +166,9 @@ Servicios desplegados:
 
 Servicio.     URL.                           Puerto.  Estado.  Tiempo
 
-TheHive.  http://localhost:9000/thehive       9000      ✅      <1s
-Cortex.   http://localhost:9001/cortex.       9001.     ✅.     <1s
-Nginx     https://localhost.                  443.      ✅.     <1s
+•TheHive.  http://localhost:9000/thehive       9000      ✅      <1s
+•Cortex.   http://localhost:9001/cortex.       9001.     ✅.     <1s
+•Nginx     https://localhost.                  443.      ✅.     <1s
 
 
 ### 5.2 Bases de Datos
@@ -179,45 +179,45 @@ Nginx     https://localhost.                  443.      ✅.     <1s
 ### 5.3 Logs
 
 6. Configuración Post-Instalación
-	•	Crear usuarios y organizaciones en TheHive y Cortex.
-	•	Integrar Cortex con TheHive vía API REST.
+• Crear usuarios y organizaciones en TheHive y Cortex.
+• Integrar Cortex con TheHive vía API REST.
 
 ⸻
 
 7. Gestión y Mantenimiento
-	•	Comandos para iniciar, detener, reiniciar servicios y revisar logs con Docker Compose.
-	•	Scripts de backup y restore: ./scripts/backup.sh, restore.sh, reset.sh.
+• Comandos para iniciar, detener, reiniciar servicios y revisar logs con Docker Compose.
+• Scripts de backup y restore: ./scripts/backup.sh, restore.sh, reset.sh.
 
 ⸻
 
 8. Seguridad
-	•	Autenticación en Elasticsearch y Cassandra
-	•	Claves secretas para TheHive y Cortex
-	•	SSL/TLS configurado en Nginx
-	•	Red aislada para contenedores
+• Autenticación en Elasticsearch y Cassandra
+• Claves secretas para TheHive y Cortex
+• SSL/TLS configurado en Nginx
+• Red aislada para contenedores
 
 Recomendaciones: contraseñas fuertes, certificados válidos, firewall, logging centralizado.
 
 
 9. Preparación para MISP y Wazuh
-	•	Conectores en TheHive y APIs REST para MISP
-	•	Forwarding de logs de Wazuh a Elasticsearch
-	•	Preparación de reglas para escalado automático de incidentes
+• Conectores en TheHive y APIs REST para MISP
+• Forwarding de logs de Wazuh a Elasticsearch
+• Preparación de reglas para escalado automático de incidentes
 
 
 10. Troubleshooting
-	•	Rutas completas para TheHive (/thehive)
-	•	Certificados autofirmados para Nginx
-	•	Permisos correctos en Windows
-	•	Verificación de red entre contenedores
-	•	Logs disponibles para diagnóstico
+• Rutas completas para TheHive (/thehive)
+• Certificados autofirmados para Nginx
+• Permisos correctos en Windows
+• Verificación de red entre contenedores
+• Logs disponibles para diagnóstico
 
 
 11. Conclusiones
-	•	Despliegue exitoso de todo el stack de seguridad
-	•	Servicios operativos y accesibles
-	•	Seguridad básica implementada
-	•	Arquitectura escalable y preparada para producción
+• Despliegue exitoso de todo el stack de seguridad
+• Servicios operativos y accesibles
+• Seguridad básica implementada
+• Arquitectura escalable y preparada para producción
 
 
 
