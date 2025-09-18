@@ -173,51 +173,52 @@ Servicios desplegados:
 
 ### 5.2 Bases de Datos
 
-• Elasticsearch: Healthy, índices listos
-• Cassandra: Healthy, keyspace TheHive configurado
+	•	Elasticsearch: Healthy, índices listos
+	•	Cassandra: Healthy, keyspace TheHive configurado
 
 ### 5.3 Logs
 
 6. Configuración Post-Instalación
-• Crear usuarios y organizaciones en TheHive y Cortex.
-• Integrar Cortex con TheHive vía API REST.
+
+	•	Crear usuarios y organizaciones en TheHive y Cortex.
+	•	Integrar Cortex con TheHive vía API REST.
 
 ⸻
 
-7. Gestión y Mantenimiento
-• Comandos para iniciar, detener, reiniciar servicios y revisar logs con Docker Compose.
-• Scripts de backup y restore: ./scripts/backup.sh, restore.sh, reset.sh.
+## 7. Gestión y Mantenimiento
+	•	Comandos para iniciar, detener, reiniciar servicios y revisar logs con Docker Compose.
+	•	Scripts de backup y restore: ./scripts/backup.sh, restore.sh, reset.sh.
 
 ⸻
 
-8. Seguridad
-• Autenticación en Elasticsearch y Cassandra
-• Claves secretas para TheHive y Cortex
-• SSL/TLS configurado en Nginx
-• Red aislada para contenedores
+## 8. Seguridad
+	•	Autenticación en Elasticsearch y Cassandra
+	•	Claves secretas para TheHive y Cortex
+	•	SSL/TLS configurado en Nginx
+	•	Red aislada para contenedores
 
 Recomendaciones: contraseñas fuertes, certificados válidos, firewall, logging centralizado.
 
 
-9. Preparación para MISP y Wazuh
-• Conectores en TheHive y APIs REST para MISP
-• Forwarding de logs de Wazuh a Elasticsearch
-• Preparación de reglas para escalado automático de incidentes
+## 9. Preparación para MISP y Wazuh
+	•	Conectores en TheHive y APIs REST para MISP
+	•	Forwarding de logs de Wazuh a Elasticsearch
+	•	Preparación de reglas para escalado automático de incidentes
 
 
-10. Troubleshooting
-• Rutas completas para TheHive (/thehive)
-• Certificados autofirmados para Nginx
-• Permisos correctos en Windows
-• Verificación de red entre contenedores
-• Logs disponibles para diagnóstico
+## 10. Troubleshooting
+	•	Rutas completas para TheHive (/thehive)
+	•	Certificados autofirmados para Nginx
+	•	Permisos correctos en Windows
+	•	Verificación de red entre contenedores
+	•	Logs disponibles para diagnóstico
 
 
-11. Conclusiones
-• Despliegue exitoso de todo el stack de seguridad
-• Servicios operativos y accesibles
-• Seguridad básica implementada
-• Arquitectura escalable y preparada para producción
+## 11. Conclusiones
+	•	Despliegue exitoso de todo el stack de seguridad
+	•	Servicios operativos y accesibles
+	•	Seguridad básica implementada
+	•	Arquitectura escalable y preparada para producción
 
 
 
