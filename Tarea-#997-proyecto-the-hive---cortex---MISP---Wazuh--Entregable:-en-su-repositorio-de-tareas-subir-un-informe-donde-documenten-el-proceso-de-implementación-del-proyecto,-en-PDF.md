@@ -6,8 +6,8 @@ En este proyecto se documenta la implementación de un stack de ciberseguridad u
 
 Este documento describe paso a paso la instalación, configuración, pruebas y despliegue de la plataforma integrada, explicando cómo cada componente interactúa y cómo se aseguraron los datos y servicios.
 
-<details>
-<summary>1.1 Objetivos del Proyecto</summary>
+
+1.1 Objetivos del Proyecto
 
 	•	Desplegar una plataforma unificada de gestión de incidentes.
 	•	Configurar TheHive como gestor central de casos de seguridad.
